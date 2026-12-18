@@ -1,5 +1,1 @@
-### 👋 Hi, I’m @jhahspu.
-
-#### 👀 I'm always open to collaborating on interesting projects. 📫 jhahspu@gmail.com
-
-I usually build.. not just configure ➡️ [electricalwholesaler.ie](https://www.electricalwholesaler.ie/en/)
+This bio is in beta. Known issues: **the author**. Workaround: *coffee*. Won't fix.
